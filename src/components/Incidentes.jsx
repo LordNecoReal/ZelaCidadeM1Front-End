@@ -10,7 +10,7 @@ export default function Incidentes() {
   const [listaIncidentes, setListaIncidentes] = useState([]);
 
   const carregarDados = async () => {
-    const resposta = await axios.get('https://zelacidade-8fqf.onrender.com/incidentes');
+    const resposta = await axios.get('https://zelacidadem1-tctt.onrender.com/incidentes');
     setListaIncidentes(resposta.data);
   }
 
@@ -20,12 +20,12 @@ export default function Incidentes() {
   
 
   return (
-    <section class="incidentes">
+    <section className="incidentes">
       <h2>Problemas Reportados</h2>
 
       <section className='container-cards'>
         {
-        listaIncidentes.map( (item) => (
+        listaIncidentes.map((item) => (
           <article key={item.id} className='card'>
             <img src={item.imagem_problema} alt={item.tipo_problema} />
             <h3>{item.tipo_problema}</h3>
